@@ -4,7 +4,7 @@
   "rotulo": "S2EA34 (BDR Sea Limited)",
   "indice": "ação SE (NYSE)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-11-28T03:06:33+00:00",
+  "coletado_em": "2026-12-01T09:47:29+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -237,21 +237,21 @@
       "variacao_mes_pct": -19.8015
     },
     {
-      "data": "2026-11-27",
-      "fechamento": 15.35,
-      "variacao_mes_pct": -5.0124
+      "data": "2026-11-30",
+      "fechamento": 15.62,
+      "variacao_mes_pct": -3.3416
     }
   ],
   "resumo": {
-    "janela_meses": 45,
-    "retorno_am_medio_pct": 1.6248,
+    "janela_meses": 46,
+    "retorno_am_medio_pct": 1.5169,
     "retorno_aa": {
-      "pessimista": -30.82,
-      "base": 21.34,
-      "otimista": 73.5
+      "pessimista": -31.84,
+      "base": 19.8,
+      "otimista": 71.44
     },
-    "volatilidade_aa": 52.16,
-    "referencia": "2026-10-30",
+    "volatilidade_aa": 51.64,
+    "referencia": "2026-11-30",
     "metodo": "CAGR mensal composto do fechamento (B3 COTAHIST) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente, ainda em curso, é excluído da média."
   }
 }

@@ -4,17 +4,12 @@
   "cnpj": "36.249.317/0001-03",
   "rotulo": "Itaú Index US Tech Ações",
   "fonte": "CVM - Dados Abertos (Informe Diário de Fundos)",
-  "coletado_em": "2026-11-28T03:07:06+00:00",
+  "coletado_em": "2026-12-01T09:48:16+00:00",
   "pontos": [
-    {
-      "data": "2025-11-28",
-      "valor_cota": 44.450956,
-      "variacao_mes_pct": null
-    },
     {
       "data": "2025-12-31",
       "valor_cota": 43.198605,
-      "variacao_mes_pct": -2.8174
+      "variacao_mes_pct": null
     },
     {
       "data": "2026-01-30",
@@ -65,18 +60,23 @@
       "data": "2026-10-30",
       "valor_cota": 50.570967,
       "variacao_mes_pct": -6.0442
+    },
+    {
+      "data": "2026-11-27",
+      "valor_cota": 47.973342,
+      "variacao_mes_pct": -5.1366
     }
   ],
   "resumo": {
     "janela_meses": 11,
-    "retorno_am_medio_pct": 1.4212,
+    "retorno_am_medio_pct": 1.2104,
     "retorno_aa": {
-      "pessimista": -7.43,
-      "base": 18.45,
-      "otimista": 44.34
+      "pessimista": -10.92,
+      "base": 15.53,
+      "otimista": 41.98
     },
-    "volatilidade_aa": 25.89,
-    "referencia": "2026-10-30",
+    "volatilidade_aa": 26.45,
+    "referencia": "2026-11-27",
     "metodo": "CAGR mensal composto do valor da cota (CVM, informe diário de FI) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente é excluído da média."
   }
 }

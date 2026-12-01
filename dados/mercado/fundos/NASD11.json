@@ -4,7 +4,7 @@
   "rotulo": "NASD11 (Trend Nasdaq)",
   "indice": "Nasdaq-100",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-11-28T03:05:35+00:00",
+  "coletado_em": "2026-12-01T09:46:12+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -237,21 +237,21 @@
       "variacao_mes_pct": -1.8282
     },
     {
-      "data": "2026-11-27",
-      "fechamento": 20.64,
-      "variacao_mes_pct": -3.9106
+      "data": "2026-11-30",
+      "fechamento": 21.0,
+      "variacao_mes_pct": -2.2346
     }
   ],
   "resumo": {
-    "janela_meses": 45,
-    "retorno_am_medio_pct": 2.1977,
+    "janela_meses": 46,
+    "retorno_am_medio_pct": 2.1014,
     "retorno_aa": {
-      "pessimista": 11.64,
-      "base": 29.81,
-      "otimista": 47.97
+      "pessimista": 10.24,
+      "base": 28.34,
+      "otimista": 46.45
     },
-    "volatilidade_aa": 18.16,
-    "referencia": "2026-10-30",
+    "volatilidade_aa": 18.1,
+    "referencia": "2026-11-30",
     "metodo": "CAGR mensal composto do fechamento (B3 COTAHIST) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente, ainda em curso, é excluído da média."
   }
 }

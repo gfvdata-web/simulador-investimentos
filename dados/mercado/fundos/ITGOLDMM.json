@@ -4,17 +4,12 @@
   "cnpj": "35.492.154/0001-22",
   "rotulo": "Itaú Index Gold Multimercado",
   "fonte": "CVM - Dados Abertos (Informe Diário de Fundos)",
-  "coletado_em": "2026-11-28T03:08:29+00:00",
+  "coletado_em": "2026-12-01T09:50:16+00:00",
   "pontos": [
-    {
-      "data": "2025-11-28",
-      "valor_cota": 33.341257,
-      "variacao_mes_pct": null
-    },
     {
       "data": "2025-12-31",
       "valor_cota": 34.454854,
-      "variacao_mes_pct": 3.34
+      "variacao_mes_pct": null
     },
     {
       "data": "2026-01-30",
@@ -65,18 +60,23 @@
       "data": "2026-10-30",
       "valor_cota": 32.498095,
       "variacao_mes_pct": -5.9676
+    },
+    {
+      "data": "2026-11-27",
+      "valor_cota": 30.580528,
+      "variacao_mes_pct": -5.9006
     }
   ],
   "resumo": {
     "janela_meses": 11,
-    "retorno_am_medio_pct": 0.0605,
+    "retorno_am_medio_pct": -0.7795,
     "retorno_aa": {
-      "pessimista": -27.05,
-      "base": 0.73,
-      "otimista": 28.51
+      "pessimista": -37.11,
+      "base": -8.96,
+      "otimista": 19.18
     },
-    "volatilidade_aa": 27.78,
-    "referencia": "2026-10-30",
+    "volatilidade_aa": 28.14,
+    "referencia": "2026-11-27",
     "metodo": "CAGR mensal composto do valor da cota (CVM, informe diário de FI) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente é excluído da média."
   }
 }

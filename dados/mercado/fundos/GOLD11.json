@@ -4,7 +4,7 @@
   "rotulo": "GOLD11 (Trend Ouro)",
   "indice": "ouro (commodity)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-11-28T03:05:07+00:00",
+  "coletado_em": "2026-12-01T09:45:34+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -237,21 +237,21 @@
       "variacao_mes_pct": -1.7504
     },
     {
-      "data": "2026-11-27",
-      "fechamento": 20.89,
-      "variacao_mes_pct": -4.5683
+      "data": "2026-11-30",
+      "fechamento": 20.9,
+      "variacao_mes_pct": -4.5226
     }
   ],
   "resumo": {
-    "janela_meses": 45,
-    "retorno_am_medio_pct": 1.7994,
+    "janela_meses": 46,
+    "retorno_am_medio_pct": 1.6619,
     "retorno_aa": {
-      "pessimista": 6.14,
-      "base": 23.86,
-      "otimista": 41.59
+      "pessimista": 4.05,
+      "base": 21.87,
+      "otimista": 39.69
     },
-    "volatilidade_aa": 17.72,
-    "referencia": "2026-10-30",
+    "volatilidade_aa": 17.82,
+    "referencia": "2026-11-30",
     "metodo": "CAGR mensal composto do fechamento (B3 COTAHIST) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente, ainda em curso, é excluído da média."
   }
 }
