@@ -4,7 +4,7 @@
   "cnpj": "36.350.655/0001-37",
   "rotulo": "Itaú Index Vale Ações",
   "fonte": "CVM - Dados Abertos (Informe Diário de Fundos)",
-  "coletado_em": "2026-12-01T09:48:36+00:00",
+  "coletado_em": "2026-12-02T16:40:59+00:00",
   "pontos": [
     {
       "data": "2025-12-31",
@@ -62,21 +62,21 @@
       "variacao_mes_pct": -11.3108
     },
     {
-      "data": "2026-11-27",
-      "valor_cota": 17.931218,
-      "variacao_mes_pct": -7.7315
+      "data": "2026-11-30",
+      "valor_cota": 18.059557,
+      "variacao_mes_pct": -7.0711
     }
   ],
   "resumo": {
     "janela_meses": 11,
-    "retorno_am_medio_pct": -1.6275,
+    "retorno_am_medio_pct": -1.5675,
     "retorno_aa": {
-      "pessimista": -46.14,
-      "base": -17.87,
-      "otimista": 10.39
+      "pessimista": -45.37,
+      "base": -17.27,
+      "otimista": 10.83
     },
-    "volatilidade_aa": 28.27,
-    "referencia": "2026-11-27",
+    "volatilidade_aa": 28.1,
+    "referencia": "2026-11-30",
     "metodo": "CAGR mensal composto do valor da cota (CVM, informe diário de FI) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente é excluído da média."
   }
 }

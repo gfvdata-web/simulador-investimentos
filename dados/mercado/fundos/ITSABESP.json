@@ -4,7 +4,7 @@
   "cnpj": "55.390.412/0001-77",
   "rotulo": "Itaú Sabesp Ações FIF RL",
   "fonte": "CVM - Dados Abertos (Informe Diário de Fundos)",
-  "coletado_em": "2026-12-01T09:49:36+00:00",
+  "coletado_em": "2026-12-02T16:42:00+00:00",
   "pontos": [
     {
       "data": "2025-12-31",
@@ -62,21 +62,21 @@
       "variacao_mes_pct": -9.9185
     },
     {
-      "data": "2026-11-27",
-      "valor_cota": 2.061201,
-      "variacao_mes_pct": 24.2107
+      "data": "2026-11-30",
+      "valor_cota": 2.076599,
+      "variacao_mes_pct": 25.1386
     }
   ],
   "resumo": {
     "janela_meses": 11,
-    "retorno_am_medio_pct": 1.8666,
+    "retorno_am_medio_pct": 1.9509,
     "retorno_aa": {
-      "pessimista": -14.05,
-      "base": 24.85,
-      "otimista": 63.75
+      "pessimista": -13.45,
+      "base": 26.09,
+      "otimista": 65.64
     },
-    "volatilidade_aa": 38.9,
-    "referencia": "2026-11-27",
+    "volatilidade_aa": 39.54,
+    "referencia": "2026-11-30",
     "metodo": "CAGR mensal composto do valor da cota (CVM, informe diário de FI) sobre os meses fechados da janela, +/- 1 desvio-padrão anualizado (desvio mensal x raiz de 12). O mês corrente é excluído da média."
   }
 }
