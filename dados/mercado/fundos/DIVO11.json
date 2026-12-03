@@ -4,7 +4,7 @@
   "rotulo": "DIVO11 (It Now IDIV)",
   "indice": "IDIV (dividendos B3)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-02T16:37:40+00:00",
+  "coletado_em": "2026-12-03T20:54:52+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": 7.0236
     },
     {
-      "data": "2026-12-01",
-      "fechamento": 125.55,
-      "variacao_mes_pct": -2.0289
+      "data": "2026-12-02",
+      "fechamento": 123.56,
+      "variacao_mes_pct": -3.5817
     }
   ],
   "resumo": {

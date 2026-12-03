@@ -4,7 +4,7 @@
   "rotulo": "NASD11 (Trend Nasdaq)",
   "indice": "Nasdaq-100",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-02T16:38:32+00:00",
+  "coletado_em": "2026-12-03T20:55:32+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -2.2346
     },
     {
-      "data": "2026-12-01",
-      "fechamento": 21.45,
-      "variacao_mes_pct": 2.1429
+      "data": "2026-12-02",
+      "fechamento": 21.34,
+      "variacao_mes_pct": 1.619
     }
   ],
   "resumo": {

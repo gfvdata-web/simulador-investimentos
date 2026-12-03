@@ -4,7 +4,7 @@
   "rotulo": "WRLD11 (Investo MSCI World)",
   "indice": "MSCI World",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-02T16:38:06+00:00",
+  "coletado_em": "2026-12-03T20:55:12+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -0.7111
     },
     {
-      "data": "2026-12-01",
-      "fechamento": 153.83,
-      "variacao_mes_pct": 1.071
+      "data": "2026-12-02",
+      "fechamento": 154.46,
+      "variacao_mes_pct": 1.4849
     }
   ],
   "resumo": {
