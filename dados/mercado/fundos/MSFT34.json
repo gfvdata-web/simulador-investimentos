@@ -4,7 +4,7 @@
   "rotulo": "MSFT34 (BDR Microsoft)",
   "indice": "ação MSFT (Nasdaq)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-08T07:02:17+00:00",
+  "coletado_em": "2026-12-09T05:19:41+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -4.4559
     },
     {
-      "data": "2026-12-07",
-      "fechamento": 107.99,
-      "variacao_mes_pct": -4.4336
+      "data": "2026-12-08",
+      "fechamento": 112.73,
+      "variacao_mes_pct": -0.2389
     }
   ],
   "resumo": {
