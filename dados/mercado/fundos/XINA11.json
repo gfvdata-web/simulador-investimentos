@@ -4,7 +4,7 @@
   "rotulo": "XINA11 (XP ETF China)",
   "indice": "ações chinesas",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-10T09:12:28+00:00",
+  "coletado_em": "2026-12-11T10:48:16+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -0.4323
     },
     {
-      "data": "2026-12-09",
-      "fechamento": 6.93,
-      "variacao_mes_pct": 0.2894
+      "data": "2026-12-10",
+      "fechamento": 6.97,
+      "variacao_mes_pct": 0.8683
     }
   ],
   "resumo": {
