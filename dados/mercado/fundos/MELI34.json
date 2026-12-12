@@ -4,7 +4,7 @@
   "rotulo": "MELI34 (BDR MercadoLibre)",
   "indice": "ação MELI (Nasdaq)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-11T10:48:47+00:00",
+  "coletado_em": "2026-12-12T10:57:39+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -4.224
     },
     {
-      "data": "2026-12-10",
-      "fechamento": 68.14,
-      "variacao_mes_pct": -3.9876
+      "data": "2026-12-11",
+      "fechamento": 69.87,
+      "variacao_mes_pct": -1.55
     }
   ],
   "resumo": {

@@ -4,7 +4,7 @@
   "rotulo": "NVDC34 (BDR Nvidia)",
   "indice": "ação NVDA (Nasdaq)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-11T10:49:47+00:00",
+  "coletado_em": "2026-12-12T10:58:53+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -24.5178
     },
     {
-      "data": "2026-12-10",
-      "fechamento": 15.1,
-      "variacao_mes_pct": -14.2533
+      "data": "2026-12-11",
+      "fechamento": 15.35,
+      "variacao_mes_pct": -12.8336
     }
   ],
   "resumo": {
