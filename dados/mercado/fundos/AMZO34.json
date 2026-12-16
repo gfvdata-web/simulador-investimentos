@@ -4,7 +4,7 @@
   "rotulo": "AMZO34 (BDR Amazon)",
   "indice": "ação AMZN (Nasdaq)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-15T15:17:44+00:00",
+  "coletado_em": "2026-12-16T09:32:10+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": 9.6646
     },
     {
-      "data": "2026-12-14",
-      "fechamento": 73.36,
-      "variacao_mes_pct": 1.9739
+      "data": "2026-12-15",
+      "fechamento": 73.16,
+      "variacao_mes_pct": 1.6959
     }
   ],
   "resumo": {
