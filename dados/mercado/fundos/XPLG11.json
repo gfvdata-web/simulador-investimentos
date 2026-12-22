@@ -5,14 +5,8 @@
   "rotulo": "XPLG11 (XP Log FII)",
   "segmento": "Logística",
   "fonte": "CVM - Dados Abertos (Informe Mensal FII)",
-  "coletado_em": "2026-12-18T23:58:34+00:00",
+  "coletado_em": "2026-12-22T02:28:16+00:00",
   "pontos": [
-    {
-      "data": "2023-11-01",
-      "dividend_yield_pct": 0.7074,
-      "valorizacao_patrimonial_pct": -0.1115,
-      "rentabilidade_efetiva_pct": 0.596
-    },
     {
       "data": "2023-12-01",
       "dividend_yield_pct": 0.7082,
@@ -222,14 +216,20 @@
       "dividend_yield_pct": 0.7852,
       "valorizacao_patrimonial_pct": -0.1407,
       "rentabilidade_efetiva_pct": 0.6445
+    },
+    {
+      "data": "2026-11-01",
+      "dividend_yield_pct": 0.7863,
+      "valorizacao_patrimonial_pct": -0.1818,
+      "rentabilidade_efetiva_pct": 0.6045
     }
   ],
   "resumo": {
     "janela_meses": 36,
-    "dividend_yield_am_medio_pct": 0.7417,
-    "valorizacao_patrimonial_am_media_pct": -0.1974,
-    "valorizacao_patrimonial_am_desvio_pct": 0.5974,
-    "referencia": "2026-10-01",
+    "dividend_yield_am_medio_pct": 0.7439,
+    "valorizacao_patrimonial_am_media_pct": -0.1994,
+    "valorizacao_patrimonial_am_desvio_pct": 0.5972,
+    "referencia": "2026-11-01",
     "metodo": "Média simples dos meses fechados publicados pela CVM (Informe Mensal FII)."
   }
 }

@@ -5,14 +5,8 @@
   "rotulo": "KNCR11 (Kinea Rendimentos Imobiliários FII)",
   "segmento": "Papel (pós-CDI)",
   "fonte": "CVM - Dados Abertos (Informe Mensal FII)",
-  "coletado_em": "2026-12-18T23:58:35+00:00",
+  "coletado_em": "2026-12-22T02:28:16+00:00",
   "pontos": [
-    {
-      "data": "2023-11-01",
-      "dividend_yield_pct": 1.0002,
-      "valorizacao_patrimonial_pct": -0.1711,
-      "rentabilidade_efetiva_pct": 0.8291
-    },
     {
       "data": "2023-12-01",
       "dividend_yield_pct": 1.0019,
@@ -222,14 +216,20 @@
       "dividend_yield_pct": 0.9468,
       "valorizacao_patrimonial_pct": -0.3774,
       "rentabilidade_efetiva_pct": 0.5694
+    },
+    {
+      "data": "2026-11-01",
+      "dividend_yield_pct": 0.9786,
+      "valorizacao_patrimonial_pct": 0.2076,
+      "rentabilidade_efetiva_pct": 1.1862
     }
   ],
   "resumo": {
     "janela_meses": 36,
-    "dividend_yield_am_medio_pct": 1.0714,
-    "valorizacao_patrimonial_am_media_pct": 0.0331,
-    "valorizacao_patrimonial_am_desvio_pct": 0.1105,
-    "referencia": "2026-10-01",
+    "dividend_yield_am_medio_pct": 1.0708,
+    "valorizacao_patrimonial_am_media_pct": 0.0436,
+    "valorizacao_patrimonial_am_desvio_pct": 0.1085,
+    "referencia": "2026-11-01",
     "metodo": "Média simples dos meses fechados publicados pela CVM (Informe Mensal FII)."
   }
 }
