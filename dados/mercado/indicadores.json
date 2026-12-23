@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-22T02:37:38+00:00",
+  "coletado_em": "2026-12-23T01:02:15+00:00",
   "completo": true,
   "campos": {
     "cdi_aa": {
@@ -8,8 +8,10 @@
       "fonte": "Banco Central do Brasil - SGS",
       "referencia_fonte": 4389,
       "valor": 13.65,
-      "origem": "fonte oficial",
-      "referencia": "2026-12-18"
+      "origem": "retrato anterior (fonte indisponivel na ultima coleta)",
+      "detalhe": "SGS 4389: HTTP Error 304: Not Modified",
+      "referencia": "2026-12-18",
+      "coletado_em": "2026-12-22T02:37:38+00:00"
     },
     "selic_meta_aa": {
       "rotulo": "Selic meta",
@@ -35,10 +37,8 @@
       "fonte": "Banco Central do Brasil - SGS",
       "referencia_fonte": 196,
       "valor": 0.6714,
-      "origem": "retrato anterior (fonte indisponivel na ultima coleta)",
-      "detalhe": "SGS 196: HTTP Error 304: Not Modified",
-      "referencia": "2026-12-01",
-      "coletado_em": "2026-12-19T00:09:24+00:00"
+      "origem": "fonte oficial",
+      "referencia": "2026-12-01"
     }
   },
   "series": [
@@ -96,7 +96,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:15+00:00"
+      "coletado_em": "2026-12-23T00:51:18+00:00"
     },
     {
       "ticker": "ALZR11",
@@ -106,7 +106,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:15+00:00"
+      "coletado_em": "2026-12-23T00:51:18+00:00"
     },
     {
       "ticker": "BTLG11",
@@ -116,7 +116,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:15+00:00"
+      "coletado_em": "2026-12-23T00:51:19+00:00"
     },
     {
       "ticker": "GGRC11",
@@ -126,7 +126,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:16+00:00"
+      "coletado_em": "2026-12-23T00:51:19+00:00"
     },
     {
       "ticker": "RECR11",
@@ -136,7 +136,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:16+00:00"
+      "coletado_em": "2026-12-23T00:51:19+00:00"
     },
     {
       "ticker": "HGLG11",
@@ -146,7 +146,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:16+00:00"
+      "coletado_em": "2026-12-23T00:51:20+00:00"
     },
     {
       "ticker": "XPLG11",
@@ -156,7 +156,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:16+00:00"
+      "coletado_em": "2026-12-23T00:51:20+00:00"
     },
     {
       "ticker": "KNCR11",
@@ -166,7 +166,7 @@
       "pontos": 36,
       "primeiro": "2023-12-01",
       "ultimo": "2026-11-01",
-      "coletado_em": "2026-12-22T02:28:16+00:00"
+      "coletado_em": "2026-12-23T00:51:20+00:00"
     },
     {
       "ticker": "DIVO11",
@@ -175,8 +175,8 @@
       "arquivo": "fundos/DIVO11.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:33:52+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:57:05+00:00"
     },
     {
       "ticker": "GOLD11",
@@ -185,8 +185,8 @@
       "arquivo": "fundos/GOLD11.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:02+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:57:17+00:00"
     },
     {
       "ticker": "WRLD11",
@@ -195,8 +195,8 @@
       "arquivo": "fundos/WRLD11.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:12+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:57:30+00:00"
     },
     {
       "ticker": "XINA11",
@@ -205,8 +205,8 @@
       "arquivo": "fundos/XINA11.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:22+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:57:42+00:00"
     },
     {
       "ticker": "NASD11",
@@ -215,8 +215,8 @@
       "arquivo": "fundos/NASD11.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:32+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:57:54+00:00"
     },
     {
       "ticker": "MSFT34",
@@ -225,8 +225,8 @@
       "arquivo": "fundos/MSFT34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:42+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:58:07+00:00"
     },
     {
       "ticker": "MELI34",
@@ -235,8 +235,8 @@
       "arquivo": "fundos/MELI34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:34:51+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:58:19+00:00"
     },
     {
       "ticker": "AMZO34",
@@ -245,8 +245,8 @@
       "arquivo": "fundos/AMZO34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:01+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:58:31+00:00"
     },
     {
       "ticker": "TSLA34",
@@ -255,8 +255,8 @@
       "arquivo": "fundos/TSLA34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:11+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:58:44+00:00"
     },
     {
       "ticker": "M2ST34",
@@ -265,8 +265,8 @@
       "arquivo": "fundos/M2ST34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:21+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:58:56+00:00"
     },
     {
       "ticker": "S2EA34",
@@ -275,8 +275,8 @@
       "arquivo": "fundos/S2EA34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:31+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:59:08+00:00"
     },
     {
       "ticker": "NFLX34",
@@ -285,8 +285,8 @@
       "arquivo": "fundos/NFLX34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:41+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:59:21+00:00"
     },
     {
       "ticker": "NVDC34",
@@ -295,8 +295,8 @@
       "arquivo": "fundos/NVDC34.json",
       "pontos": 48,
       "primeiro": "2023-01-31",
-      "ultimo": "2026-12-21",
-      "coletado_em": "2026-12-22T02:35:51+00:00"
+      "ultimo": "2026-12-22",
+      "coletado_em": "2026-12-23T00:59:33+00:00"
     },
     {
       "ticker": "ITUSTECH",
@@ -306,7 +306,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:36:05+00:00"
+      "coletado_em": "2026-12-23T00:59:54+00:00"
     },
     {
       "ticker": "ITVALE",
@@ -316,7 +316,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:36:18+00:00"
+      "coletado_em": "2026-12-23T01:00:14+00:00"
     },
     {
       "ticker": "ITUNIBCO",
@@ -326,7 +326,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:36:32+00:00"
+      "coletado_em": "2026-12-23T01:00:34+00:00"
     },
     {
       "ticker": "ITELEBRAS",
@@ -336,7 +336,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:36:45+00:00"
+      "coletado_em": "2026-12-23T01:00:54+00:00"
     },
     {
       "ticker": "ITSABESP",
@@ -346,7 +346,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:36:58+00:00"
+      "coletado_em": "2026-12-23T01:01:14+00:00"
     },
     {
       "ticker": "ITGDPLUS",
@@ -356,7 +356,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:37:12+00:00"
+      "coletado_em": "2026-12-23T01:01:35+00:00"
     },
     {
       "ticker": "ITGOLDMM",
@@ -366,7 +366,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:37:25+00:00"
+      "coletado_em": "2026-12-23T01:01:55+00:00"
     },
     {
       "ticker": "ITMODMM",
@@ -376,7 +376,7 @@
       "pontos": 12,
       "primeiro": "2025-12-31",
       "ultimo": "2026-11-30",
-      "coletado_em": "2026-12-22T02:37:38+00:00"
+      "coletado_em": "2026-12-23T01:02:15+00:00"
     }
   ]
 }
