@@ -4,7 +4,7 @@
   "rotulo": "M2ST34 (BDR Strategy, ex-MicroStrategy)",
   "indice": "ação MSTR (Nasdaq)",
   "fonte": "B3 - Séries Históricas (COTAHIST)",
-  "coletado_em": "2026-12-23T00:58:56+00:00",
+  "coletado_em": "2026-12-24T01:06:14+00:00",
   "pontos": [
     {
       "data": "2023-01-31",
@@ -242,9 +242,9 @@
       "variacao_mes_pct": -37.8325
     },
     {
-      "data": "2026-12-22",
-      "fechamento": 4.96,
-      "variacao_mes_pct": -21.3946
+      "data": "2026-12-23",
+      "fechamento": 4.92,
+      "variacao_mes_pct": -22.0285
     }
   ],
   "resumo": {
